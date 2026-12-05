@@ -1,0 +1,10 @@
+build/
+build_asan/
+cmake-build-*/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+models/*.json
+.DS_Store
